@@ -48,6 +48,15 @@ D-Shot is not directed at children under 13. We do not knowingly collect any dat
 
 We may update this privacy policy from time to time. Changes will be posted at this URL with an updated date.
 
+## AI Processing and User Media (Photos/Videos)
+
+D-Shot utilizes advanced artificial intelligence to provide cinematic scene breakdowns. To provide this functionality, we must process your media off-device. Please read carefully to understand how your data is handled:
+
+* **What We Collect:** When you analyze a video, D-Shot does not upload or store your entire video file. Instead, the app locally extracts a limited number of static image frames from the video.
+* **Third-Party AI Providers:** These extracted image frames, along with their timestamps, are securely transmitted to our third-party AI provider, **Anthropic (Claude AI)**, which analyzes the images to generate the text prompts.
+* **Secure Transit:** Your data is routed securely through our proprietary proxy servers hosted on Google Firebase to ensure secure transmission and protect our infrastructure. 
+* **Data Retention & Privacy:** We do not persistently store your image frames on our servers. The data shared with Anthropic is processed ephemerally to fulfill your request. Your image frames and generated prompts are **not** used by Anthropic to train their foundational AI models, and the data is deleted from their servers after processing in accordance with their enterprise data retention policies.
+
 ## Contact
 
 If you have questions about this privacy policy, contact us at:
